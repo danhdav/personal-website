@@ -14,6 +14,11 @@ $chinese-silver: #cccccc;
 $anti-flash-white: #f1f1f1;
 $lapis-lazuli: #21759b; 
 
+// Custom ones
+$raisin-black: #242124;
+$smoky-black: #100c08;
+$off-white-variant: #faf7eb;
+
 // Default Colors and Opacity for Admonition
 $blueberry: #448aff;
 $turquoise-surf: #00b8d4;
@@ -29,16 +34,16 @@ $admonition-background-opacity : 0.1;
 $dimmed-opacity: 0.8 !default;
 
 // Background color
-$html-background: $davys-grey !default;
+$html-background:$raisin-black !default;
 
 // Site Navigation color
-$site-nav-children-border-right:$css-grey !default;
+$site-nav-children-border-right:$raisin-black !default;
 
 // Posts seperator in list view
-$post-item-border-bottom: $css-grey !default;
+$post-item-border-bottom: $smoky-black !default;
 
 // Pinned posts group seperator in list view
-$pinned-posts-group-border-bottom: $css-grey !default;
+$pinned-posts-group-border-bottom: $smoky-black !default;
 
 // Elements of the site which are expected to follow accent color
 // In this current form, `accentColor` in hugo.toml will have higher precedence than these declarations
@@ -75,7 +80,7 @@ $tableofcontents-scrollbar-thumb: $japanese-indigo !default;
 $tableofcontents-scrollbar-thumb-hover: lighten($japanese-indigo, 10%) !default;
 
 // Text color
-$text: $bright-grey !default;
+$text: $off-white-variant !default;
 
 // Text selection color
 $text-select: $css-grey !default;
@@ -109,10 +114,10 @@ $highlight-copy-btn-hover: $sonic-silver !default;
 $highlight-copy-btn-background: $granite-grey !default;
 
 // Site Header color
-$site-header-background:$arsenic !default;
+$site-header-background:$smoky-black !default;
 
 // Mobile menu color
-$mobile-menu-background: $arsenic !default;
+$mobile-menu-background: $smoky-black !default;
 
 // Accessibility - Screen reader
 $screen-reader-text: $lapis-lazuli !default;

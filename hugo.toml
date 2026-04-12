@@ -14,6 +14,8 @@ title = 'Daniel Hori Davila'
   homeSubtitlePrinter = true
   shareSocial = true
 
+  accentColor = "#ffc0cb"
+
   [[params.socialLinks]]
     name = "github"
     url = "https://github.com/danhdav"
@@ -38,7 +40,7 @@ title = 'Daniel Hori Davila'
 
   [[menu.main]]
     name = "Gallery"
-    url = "gallery/gallery-home"
+    url = "gallery/"
     weight = 10
 
   [[menu.main]]
