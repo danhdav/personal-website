@@ -1,4 +1,4 @@
-baseURL = "http://example.org/"
+baseURL = "https://danhdav.github.io/"
 defaultContentLanguage = "en"
 theme = 'hermit-v2'
 title = 'Daniel Hori Davila'
@@ -27,11 +27,21 @@ title = 'Daniel Hori Davila'
 [menu]
 
   [[menu.main]]
-    name = "Posts"
+    name = "Blog"
     url = "posts/"
     weight = 10
 
   [[menu.main]]
     name = "About"
     url = "about/about-me"
-    weight = 20
+    weight = 10
+
+  [[menu.main]]
+    name = "Gallery"
+    url = "gallery/gallery-home"
+    weight = 10
+
+  [[menu.main]]
+    name = "Portfolio"
+    url = "projects/"
+    weight = 10
