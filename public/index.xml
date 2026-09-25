@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Daniel Hori Davila</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on Daniel Hori Davila</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 24 Sep 2026 21:45:57 -0500</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Flipping Clothes: 1 Month Update</title>
+      <link>http://localhost:1313/posts/reselling/</link>
+      <pubDate>Thu, 24 Sep 2026 21:45:57 -0500</pubDate>
+      <guid>http://localhost:1313/posts/reselling/</guid>
+      <description>I got into flipping clothes after trying to thrift for myself. I have a couple of thrift stores in my area, but I’ve noticed a drop in inventory quality over the past couple of years due to the oversaturation of fast fashion. As a result, this hustle is quite time-consuming: taking photos, paying for gas, packaging, and even cleaning dirty items—work that’s often obscured by the success of vendors you see online.</description>
+    </item>
+    <item>
+      <title>Disaster Assessment</title>
+      <link>http://localhost:1313/projects/disaster-vlm/</link>
+      <pubDate>Sat, 11 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/disaster-vlm/</guid>
+      <description>This was my senior capstone group project, and a crucial opportunity for me to dive into Langchain and OpenRouter more.&#xA;It consists of a dashboard map showing satellite before-and-after disaster images and their respective locations. We bench-marked and integrated a Vision Language Model to predict and show the severity of each disaster.&#xA;The dashboard contains an integrated chat bot using Retrieval Augmented Generation. Yes, I understand there are now better methods to fetch data now instead of text chunking, but this was more about prioritizing the MVPs and deployment.</description>
+    </item>
+    <item>
+      <title>Taxmaxx</title>
+      <link>http://localhost:1313/projects/taxmaxx/</link>
+      <pubDate>Mon, 09 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/taxmaxx/</guid>
+      <description>HackAI was my first hackathon where I paired up with a random group of people. In honor of tax season (RIP), we decided to make a personal tax assistant. The app was tailored towards inexperienced filers who want a quick and private way to optimize and analyze their tax metrics by simply uploading their tax forms.&#xA;We used the Azure Document Inference API for this POC, which supports all 800 tax form types from their extensive fine-tuned models.</description>
+    </item>
+    <item>
+      <title>Europe Fall 2025</title>
+      <link>http://localhost:1313/posts/fall-abroad/</link>
+      <pubDate>Wed, 24 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/fall-abroad/</guid>
+      <description>Here is a collection of places I have visited over the course of living in Europe for five months:&#xA;Place Description Spain Madrid, Barcelona, Valencia, Bilbao. I also did small day trips around those cities like Tarragona, Donostia-San Sebastian, and Toledo. Morocco I did a small tour to Merzouga starting from Marrakesh. There were many stops along Ait Ben Haddou and Ouarzazate. The final day consisted of a day trip to Essouaira.</description>
+    </item>
+    <item>
+      <title>About Me</title>
+      <link>http://localhost:1313/about/about-me/</link>
+      <pubDate>Fri, 15 Aug 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/about-me/</guid>
+      <description>I am a software architect experienced in automation, APIs, and orchestration systems. I love system design and am inclined towards higher education for Systems engineering with respect to sustainable/environmental infrastructure.&#xA;One could describe me as a modern day beatnik in some ways. But I believe the best way to describe me is someone who embraces high professionalism with youthfulness.&#xA;I have a multitude of hobbies, ranging from tech to nature. I became a tech enthusiast via Linux and cybersecurity in high school, and eventually became Google IT Support certified my junior year (though it did not prove useful in the coming years).</description>
+    </item>
+    <item>
+      <title>Tool Crib</title>
+      <link>http://localhost:1313/projects/tool-crib/</link>
+      <pubDate>Thu, 11 May 2023 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/tool-crib/</guid>
+      <description>I took an engineering elective that caters towards community service projects (you can find more information here). Normally you would expect to be grouped with upperclassmen in a project as a first-year, but random selection put me in a team of individuals with little to no experience as well, so we all had to shoulder a lot more responsibility.&#xA;The fabrication shop on campus that is part of UTDesign needed an administrative tool-tracking app for their hardware tools.</description>
+    </item>
+    <item>
+      <title>Summer</title>
+      <link>http://localhost:1313/projects/summer/</link>
+      <pubDate>Fri, 28 Apr 2023 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/summer/</guid>
+      <description>My university&amp;rsquo;s Association of Computing and Machinery chapter has a &amp;ldquo;Projects&amp;rdquo; division for students interested in application development every semester. Each project group contains an industry mentor and a project manager for help.&#xA;I was part of a team of four that developed a proof-of-concept study tool app named Summer. This was around the time OpenAI released their first models to the public, so we utilized GPT-3.5 to generate summaries and quizzes from educational YouTube videos.</description>
+    </item>
+  </channel>
+</rss>
